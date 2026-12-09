@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.3.1 (UNDER DEVELOPMENT)
+## 0.3.1 (2026-12-08)
 
 * Reuse the Redis client across session stores.
 
